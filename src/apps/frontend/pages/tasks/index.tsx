@@ -124,8 +124,7 @@ const TaskList: React.FC = () => {
         </div>
       ) : tasks.length === 0 ? (
         <div className="rounded-lg bg-white p-12 text-center shadow-lg">
-          <p className="mb-4 text-gray-600">No tasks found. Create your first task!</p>
-          <Button onClick={handleCreate}>Create Task</Button>
+          <p className="text-gray-600">No tasks found. Click "Create Task" button above to get started!</p>
         </div>
       ) : (
         <>
