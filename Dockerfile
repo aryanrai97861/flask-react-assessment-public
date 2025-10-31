@@ -1,4 +1,4 @@
-FROM ubuntu:20.04
+FROM ubuntu:22.04
 ARG DEBIAN_FRONTEND=noninteractive
 
 WORKDIR /app
@@ -47,4 +47,3 @@ ARG APP_ENV
 RUN npm run build
 
 CMD [ "npm", "start" ]
-
