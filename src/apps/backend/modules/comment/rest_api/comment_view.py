@@ -22,7 +22,7 @@ from modules.comment.types import (
 class CommentView(MethodView):
     @access_auth_middleware
     def post(self, account_id: str, task_id: str) -> ResponseReturnValue:
-        request_data = request.get_json()
+        request_data = request.get_json(silent=True)
 
         if request_data is None:
             raise CommentBadRequestError("Request body is required")
@@ -75,7 +75,7 @@ class CommentView(MethodView):
 
     @access_auth_middleware
     def patch(self, account_id: str, task_id: str, comment_id: str) -> ResponseReturnValue:
-        request_data = request.get_json()
+        request_data = request.get_json(silent=True)
 
         if request_data is None:
             raise CommentBadRequestError("Request body is required")
