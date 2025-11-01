@@ -8,6 +8,13 @@ import {
 } from 'frontend/types/async-operation';
 import { AccessToken, KeyboardKeys, PhoneNumber } from 'frontend/types/auth';
 import { ApiResponse, ApiError } from 'frontend/types/service-response';
+import {
+  Task,
+  CreateTaskPayload,
+  UpdateTaskPayload,
+  PaginationParams,
+  PaginatedTasksResponse,
+} from 'frontend/types/task';
 import { UserMenuDropdownItem } from 'frontend/types/user-menu-dropdown-item';
 
 export {
@@ -17,8 +24,13 @@ export {
   ApiResponse,
   AsyncError,
   AsyncResult,
+  CreateTaskPayload,
   KeyboardKeys,
+  PaginatedTasksResponse,
+  PaginationParams,
   PhoneNumber,
+  Task,
+  UpdateTaskPayload,
   UseAsyncResponse,
   DatadogUser,
   UserMenuDropdownItem,
